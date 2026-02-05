@@ -1,0 +1,14 @@
+body{
+    background-color: rgb(90, 90, 233);
+   }
+div{
+    height: 200px;
+    width: 100%;
+border: 2px solid rgb(43, 6, 95);
+border-radius: 15px;
+display: block;
+align-content: center;
+text-align: center;
+color: rgb(43, 6, 95);
+font-size: 1.2rem;
+}
